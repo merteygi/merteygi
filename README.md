@@ -1,10 +1,25 @@
 # Mert Eygi · Data Analytics & Data Science
 
-I started in telecom engineering and moved into analytics through digital subscription services. My work spans customer segmentation, churn prediction and experimentation. Today I work in e-commerce and retail, building tools for purchasing and replenishment and investigating changes in customer behaviour.
+Utrecht, Netherlands · [LinkedIn](https://www.linkedin.com/in/merteygi/)
 
-One question I keep coming back to is **what would we do differently if we knew the answer?** When a store sells out, for example, sales history alone can make a popular item look like a poor performer.
+I build tools in Python and SQL to help retail teams decide what to buy, where to send stock and which changes in sales deserve attention. I started in telecom engineering and moved into analytics through customer segmentation, churn prediction and experimentation.
 
-## Selected analyses
+## Retail & e-commerce
+
+**A store sold a medium. What does that tell us about demand for small and large?**
+
+If neither size was on the shelf, zero sales tell us very little. That’s one reason my [replenishment workflow](https://github.com/merteygi/retail-replenishment) considers adjacent sizes. A planner can follow the decision from estimated demand through store eligibility and warehouse availability to the [approved transfer](https://github.com/merteygi/retail-replenishment/blob/main/examples/recommendations.csv).
+
+These four projects are simplified versions of tools I developed for retail teams. Each includes a workflow diagram, runnable Python and tests. The examples use synthetic data and illustrative settings.
+
+| Project | Decision | What to look for |
+| --- | --- | --- |
+| [Retail replenishment](https://github.com/merteygi/retail-replenishment) | How much stock can each store receive? | A store can have a genuine shortage and still receive nothing once online demand and other stores’ allocations are accounted for. |
+| [Executive sales reporting](https://github.com/merteygi/executive-sales-reporting) | Is a shirt launch underperforming? | Dutch Home Shirt sales fell **68%** over the reporting week but rose **20%** when comparing the first two selling days of each launch. |
+| [Product alternatives](https://github.com/merteygi/product-alternatives) | Which substitute should a shopper see first? | A shoe with a different name outranks an exact name match because its fit and playing surface are a better match. |
+| [Google Shopping labels](https://github.com/merteygi/shopping-product-labels) | Which listings deserve a closer look? | The same 45 clicks and 3.5× return earn a Hero label in one market and a Zombie label in another. |
+
+## More analyses
 
 | Question | Approach | What to look for |
 | --- | --- | --- |
@@ -16,5 +31,3 @@ One question I keep coming back to is **what would we do differently if we knew 
 ## Outside work
 
 I built [Photo Organizer](https://github.com/merteygi/photo-organizer) to organise and verify copies of a personal photo archive. [Photo Atlas](https://github.com/merteygi/photo-atlas) lets me explore those memories by place and time.
-
-[LinkedIn](https://www.linkedin.com/in/merteygi/) · Utrecht, Netherlands
