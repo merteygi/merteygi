@@ -17,7 +17,7 @@ These four projects are simplified versions of tools I developed for retail team
 | [Retail replenishment](https://github.com/merteygi/retail-replenishment) | How much stock can each store receive? | A sale in medium can prompt a check of small and large. Zero sales mean little if those sizes were unavailable. |
 | [Executive sales reporting](https://github.com/merteygi/executive-sales-reporting) | Is a shirt launch underperforming? | Dutch Home Shirt sales fell **68%** over the reporting week but rose **20%** when comparing the first two selling days of each launch. |
 | [Product alternatives](https://github.com/merteygi/product-alternatives) | Which substitute should a shopper see first? | A shoe with a different name outranks an exact name match because its fit and playing surface are a better match. |
-| [Google Shopping labels](https://github.com/merteygi/shopping-product-labels) | Which listings deserve a closer look? | The same 45 clicks and 3.5× return earn a Hero label in one market and a Zombie label in another. |
+| [Google Shopping labels](https://github.com/merteygi/shopping-product-labels) | Where should we review ad spend or test more exposure? | I combined Shopping and Performance Max data to label each variant by clicks and return on ad spend. The team can separate listings that attract costly traffic from promising products with little exposure. |
 
 ## More analyses
 
