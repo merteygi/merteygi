@@ -2,7 +2,7 @@
 
 Utrecht, Netherlands · [LinkedIn](https://www.linkedin.com/in/merteygi/)
 
-I build tools in Python and SQL to help retail teams decide what to buy, where to send stock and which changes in sales deserve attention. I started in telecom engineering and moved into analytics through customer segmentation, churn prediction and experimentation.
+I’m an engineer by training with around eight years of experience in analytics and data science across telecom, e-commerce and retail. I’m most curious about the moments when the numbers challenge what we expect. I work with teams to understand what’s driving the change, test possible explanations and decide what to do next.
 
 ## Retail & e-commerce
 
