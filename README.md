@@ -6,15 +6,15 @@ I build tools in Python and SQL to help retail teams decide what to buy, where t
 
 ## Retail & e-commerce
 
-**A store sold a medium. What does that tell us about demand for small and large?**
+**When several stores need the same stock, who gets it first?**
 
-If neither size was on the shelf, zero sales tell us very little. That’s one reason my [replenishment workflow](https://github.com/merteygi/retail-replenishment) considers adjacent sizes. A planner can follow the decision from estimated demand through store eligibility and warehouse availability to the [approved transfer](https://github.com/merteygi/retail-replenishment/blob/main/examples/recommendations.csv).
+My [replenishment workflow](https://github.com/merteygi/retail-replenishment) separates what a store needs from what the warehouse can send. It checks assortment rules, reserves stock for online orders and records the reason for each [transfer decision](https://github.com/merteygi/retail-replenishment/blob/main/examples/recommendations.csv).
 
 These four projects are simplified versions of tools I developed for retail teams. Each includes a workflow diagram, runnable Python and tests. The examples use synthetic data and illustrative settings.
 
 | Project | Decision | What to look for |
 | --- | --- | --- |
-| [Retail replenishment](https://github.com/merteygi/retail-replenishment) | How much stock can each store receive? | A store can have a genuine shortage and still receive nothing once online demand and other stores’ allocations are accounted for. |
+| [Retail replenishment](https://github.com/merteygi/retail-replenishment) | How much stock can each store receive? | A sale in medium can prompt a check of small and large. Zero sales mean little if those sizes were unavailable. |
 | [Executive sales reporting](https://github.com/merteygi/executive-sales-reporting) | Is a shirt launch underperforming? | Dutch Home Shirt sales fell **68%** over the reporting week but rose **20%** when comparing the first two selling days of each launch. |
 | [Product alternatives](https://github.com/merteygi/product-alternatives) | Which substitute should a shopper see first? | A shoe with a different name outranks an exact name match because its fit and playing surface are a better match. |
 | [Google Shopping labels](https://github.com/merteygi/shopping-product-labels) | Which listings deserve a closer look? | The same 45 clicks and 3.5× return earn a Hero label in one market and a Zombie label in another. |
