@@ -4,6 +4,18 @@ Utrecht, Netherlands · [LinkedIn](https://www.linkedin.com/in/merteygi/)
 
 I’m an engineer by training with around eight years of experience in analytics and data science across telecom, e-commerce and retail. I’m most curious about the moments when the numbers challenge what we expect. I work with teams to understand what’s driving the change, test possible explanations and decide what to do next.
 
+## Featured project · [AI Content Studio](https://github.com/merteygi/ai-content-studio)
+
+**An editor corrects one detail in Dutch. Which translations now need a second look?**
+
+I built a generative AI tool that helps retail editors draft and review product copy across four storefronts. It pulls product details from the catalogue, applies the right writing template and checks each translation for missing sections or bullet points.
+
+If an editor corrects a football boot’s playing surface, the dashboard flags drafts based on the earlier Dutch text. The warning follows those drafts into Excel so the next reviewer knows what to check.
+
+[![Copa Mundial demo showing Dutch, Belgian Dutch, UK English and French drafts side by side](https://raw.githubusercontent.com/merteygi/ai-content-studio/main/docs/review.png)](https://github.com/merteygi/ai-content-studio#walk-through-a-product)
+
+[Explore the Copa Mundial walkthrough](https://github.com/merteygi/ai-content-studio#walk-through-a-product) · [Run the offline demo](https://github.com/merteygi/ai-content-studio#run-locally) · [See the validation tests](https://github.com/merteygi/ai-content-studio/blob/main/tests/test_studio.py)
+
 ## Retail & e-commerce
 
 **When several stores need the same stock, who gets it first?**
