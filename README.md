@@ -2,7 +2,7 @@
 
 Utrecht, Netherlands · [LinkedIn](https://www.linkedin.com/in/merteygi/)
 
-I’m an engineer by training with around eight years of experience in analytics and data science across telecom, e-commerce and retail. I’m most curious about the moments when the numbers challenge what we expect. I work with teams to understand what’s driving the change, test possible explanations and decide what to do next.
+With an engineering background and experience across e-commerce, retail and telecom, I combine statistical thinking, predictive modelling and applied AI to solve complex business problems and improve decision-making.
 
 ## Featured project · [AI Content Studio](https://github.com/merteygi/ai-content-studio)
 
