@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="545" viewBox="0 0 820 545">
+<title>Six jerseys in the warehouse. Two reserved online, three sent to Alder, one still available.</title>
+<rect width="820" height="545" fill="#f3f7fc"/>
+<g font-family="Arial, sans-serif" fill="#173359">
+<text x="44" y="58" font-size="21" font-weight="bold" letter-spacing="2">RETAIL REPLENISHMENT</text>
+<text x="44" y="111" font-size="36" font-weight="bold">Where do six jerseys go?</text>
+<rect x="44" y="148" width="111" height="74" rx="8" fill="#1454a4"/><rect x="168" y="148" width="111" height="74" rx="8" fill="#1454a4"/><rect x="292" y="148" width="111" height="74" rx="8" fill="#09816f"/><rect x="416" y="148" width="111" height="74" rx="8" fill="#09816f"/><rect x="540" y="148" width="111" height="74" rx="8" fill="#09816f"/><rect x="664" y="148" width="111" height="74" rx="8" fill="#61758e"/>
+<g font-size="23" text-anchor="middle" fill="white" font-weight="bold">
+<text x="161" y="194">2 online</text><text x="471" y="194">3 to Alder</text><text x="719" y="194">1 left</text></g>
+<rect x="44" y="260" width="731" height="235" fill="white" rx="14"/>
+<g font-size="25" font-weight="bold" transform="translate(0 305)"><text x="75">Store</text><text x="458" text-anchor="end">Requested</text><text x="738" text-anchor="end">Approved</text></g><g font-size="25" font-weight="normal" transform="translate(0 360)"><text x="75">Alder</text><text x="458" text-anchor="end">3</text><text x="738" text-anchor="end">3</text></g><g font-size="25" font-weight="normal" transform="translate(0 415)"><text x="75">Brook</text><text x="458" text-anchor="end">2</text><text x="738" text-anchor="end">0</text></g><g font-size="25" font-weight="normal" transform="translate(0 470)"><text x="75">Cove</text><text x="458" text-anchor="end">1</text><text x="738" text-anchor="end">0</text></g>
+</g></svg>
