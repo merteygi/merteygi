@@ -2,44 +2,53 @@
 
 Utrecht, Netherlands · [LinkedIn](https://www.linkedin.com/in/merteygi/)
 
-With an engineering background and experience across e-commerce, retail and telecom, I combine statistical thinking, predictive modelling and applied AI to solve complex business problems and improve decision-making.
+I have an engineering background and experience in e-commerce, retail and telecom. I use data to understand customer behaviour, estimate demand and help teams decide what to do next.
 
-## Featured project · [AI Content Studio](https://github.com/merteygi/ai-content-studio)
+My work spans experimentation, predictive modelling and applied AI. I also build tools that let people inspect a recommendation and test how it changes when they adjust the assumptions.
 
-**An editor corrects one detail in Dutch. Which translations now need a second look?**
+## Featured projects
 
-I built a generative AI tool that helps retail editors draft and review product copy across four storefronts. It pulls product details from the catalogue, applies the right writing template and checks each translation for missing sections or bullet points.
+These public versions of tools I developed for retail teams use synthetic data and illustrative settings. Select a project to see the workflow, code and tests.
 
-If an editor corrects a football boot’s playing surface, the dashboard flags drafts based on the earlier Dutch text. The warning follows those drafts into Excel so the next reviewer knows what to check.
+| [Future Buying](https://github.com/merteygi/future-buying) | [Product Performance](https://github.com/merteygi/product-performance) |
+| :--- | :--- |
+| **Which boot should we buy more of next season?** Black outsold blue by 255 pairs. After accounting for stockouts and markdowns, the plan recommends 245 more pairs in blue. | **Should we lower the price?** A boot sold just two pairs in a week with 65 still in stock. Only 20% of sizes were available, so the first recommendation was to check the size range. |
+| [![Purchase recommendations by size and channel](https://raw.githubusercontent.com/merteygi/future-buying/main/docs/plan.png)](https://github.com/merteygi/future-buying) | [![Product score, seven signals and recommended action](https://raw.githubusercontent.com/merteygi/product-performance/main/docs/product.png)](https://github.com/merteygi/product-performance) |
+| **[AI Content Studio](https://github.com/merteygi/ai-content-studio)** | **[Retail Replenishment](https://github.com/merteygi/retail-replenishment)** |
+| **Which translations need another look?** When an editor corrects a detail in the Dutch product copy, the tool flags translations based on the earlier version. The warning follows the drafts into Excel. | **Why leave a jersey in the warehouse when a store needs it?** The decision log shows how reserving stock for online orders and processing whole requests in sequence can leave one unit unallocated. |
+| [![Product copy review across four markets](https://raw.githubusercontent.com/merteygi/ai-content-studio/main/docs/review.png)](https://github.com/merteygi/ai-content-studio) | [![Six jerseys split between online reserve, approved transfers and remaining stock](https://raw.githubusercontent.com/merteygi/merteygi/main/assets/jersey-allocation.svg)](https://github.com/merteygi/retail-replenishment) |
 
-[![Copa Mundial demo showing Dutch, Belgian Dutch, UK English and French drafts side by side](https://raw.githubusercontent.com/merteygi/ai-content-studio/main/docs/review.png)](https://github.com/merteygi/ai-content-studio#walk-through-a-product)
+## Commercial & e-commerce analytics
 
-[Explore the Copa Mundial walkthrough](https://github.com/merteygi/ai-content-studio#walk-through-a-product) · [Run the offline demo](https://github.com/merteygi/ai-content-studio#run-locally) · [See the validation tests](https://github.com/merteygi/ai-content-studio/blob/main/tests/test_studio.py)
+| Project | Decision |
+| :--- | :--- |
+| [Executive Sales Reporting](https://github.com/merteygi/executive-sales-reporting) | Is a shirt launch underperforming? Sales fell 68% over the reporting week but rose 20% when comparing the first two selling days of each launch. |
+| [Google Shopping Labels](https://github.com/merteygi/shopping-product-labels) | Which listings deserve more exposure? Click volume and return on ad spend help distinguish costly underperformance from limited evidence. |
+| [Product Alternatives](https://github.com/merteygi/product-alternatives) | Which substitute should a shopper see first? Fit and playing surface can outweigh an exact name match. |
 
-## Retail & e-commerce
-
-**When several stores need the same stock, who gets it first?**
-
-My [replenishment workflow](https://github.com/merteygi/retail-replenishment) separates what a store needs from what the warehouse can send. It checks assortment rules, reserves stock for online orders and records the reason for each [transfer decision](https://github.com/merteygi/retail-replenishment/blob/main/examples/recommendations.csv).
-
-These four projects are simplified versions of tools I developed for retail teams. Each includes a workflow diagram, runnable Python and tests. The examples use synthetic data and illustrative settings.
-
-| Project | Decision | What to look for |
-| --- | --- | --- |
-| [Retail replenishment](https://github.com/merteygi/retail-replenishment) | How much stock can each store receive? | A sale in medium can prompt a check of small and large. Zero sales mean little if those sizes were unavailable. |
-| [Executive sales reporting](https://github.com/merteygi/executive-sales-reporting) | Is a shirt launch underperforming? | Dutch Home Shirt sales fell **68%** over the reporting week but rose **20%** when comparing the first two selling days of each launch. |
-| [Product alternatives](https://github.com/merteygi/product-alternatives) | Which substitute should a shopper see first? | A shoe with a different name outranks an exact name match because its fit and playing surface are a better match. |
-| [Google Shopping labels](https://github.com/merteygi/shopping-product-labels) | Where should we review ad spend or test more exposure? | I combined Shopping and Performance Max data to label each variant by clicks and return on ad spend. The team can separate listings that attract costly traffic from promising products with little exposure. |
-
-## More analyses
+## Data science & statistical analysis
 
 | Question | Approach | What to look for |
 | --- | --- | --- |
-| [Which stores should get the last five pairs?](https://github.com/merteygi/SQL_Examples/tree/main/retail) | SQL · Python tests | Why a smaller shortfall can be worth filling first in a simulated allocation |
 | [Would a different attribution model change the budget discussion?](https://github.com/merteygi/AttributionModels) | Python · Markov chains | Instagram moves up a place. What evidence would justify moving spend? |
 | [Are the same customers coming back?](https://github.com/merteygi/cohort_analysis_demo) | Streamlit · pandas · [SQL](https://github.com/merteygi/SQL_Examples/blob/main/retention.sql) | Two months with identical retention can have completely different returning buyers |
 | [Which departures should operations flag?](https://github.com/merteygi/DS_Classification_for_Flight_Data) | Classification · time-based evaluation | How recorded delay causes can leak the outcome into a prediction |
 
-## Outside work
+## SQL & data analysis
+
+[Which stores should get the last five pairs?](https://github.com/merteygi/SQL_Examples/tree/main/retail) · A SQL allocation example with Python tests shows when filling a smaller shortfall first can help.
+
+[Customer retention in SQL](https://github.com/merteygi/SQL_Examples/blob/main/retention.sql) · Follow customer cohorts over time and compare repeat purchasing patterns.
+
+## Technical skills
+
+| Area | Methods and tools |
+| :--- | :--- |
+| Analytics & data science | Experimentation, statistical analysis, forecasting, segmentation, classification |
+| Programming & data | Python, SQL, pandas, NumPy, BigQuery, MySQL |
+| Dashboards & applications | Streamlit, Dash, Plotly, FastAPI, Power BI, Looker Studio |
+| Applied AI | LLM integration, prompt design, multilingual content validation |
+
+## Personal projects
 
 I built [Photo Organizer](https://github.com/merteygi/photo-organizer) to organise and verify copies of a personal photo archive. [Photo Atlas](https://github.com/merteygi/photo-atlas) lets me explore those memories by place and time.
